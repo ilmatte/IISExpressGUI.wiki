@@ -21,9 +21,9 @@ If you select one you can edit and save your changes:<br>
 - the physical path of the folder containing the website<br>
 <br>
 As soon as you move your focus out of the textbox you wrote in you will get validation errors if any, otherwise the Save button will be enabled:</p>
-<p><img src="Documentation_EditedSiteInvalid.png" alt="Invalid Path" width="602" height="401" style="vertical-align:baseline"><br>
+<p><img src="https://github.com/ilmatte/IISExpressGUI/blob/gh-pages/docs/Documentation_EditedSiteInvalid.png" alt="Invalid Path" width="602" height="401" style="vertical-align:baseline"><br>
 <br>
-<img title="Edited WebSite" src="Documentation_EditedSite.png" alt="Edited WebSite" width="602" height="401" style="vertical-align:baseline"></p>
+<img title="Edited WebSite" src="https://github.com/ilmatte/IISExpressGUI/blob/gh-pages/docs/Documentation_EditedSite.png" alt="Edited WebSite" width="602" height="401" style="vertical-align:baseline"></p>
 <h2>Start and Stop</h2>
 <p>If you right click on a WebSite on the left side, a context menu will pop up allowing you to start/stop the WebSite depending on its current status:<br>
 <br>
