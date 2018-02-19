@@ -27,13 +27,13 @@ As soon as you move your focus out of the textbox you wrote in you will get vali
 <h2>Start and Stop</h2>
 <p>If you right click on a WebSite on the left side, a context menu will pop up allowing you to start/stop the WebSite depending on its current status:<br>
 <br>
-<img title="Start WebSite" src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=iisexpressgui&DownloadId=695301" alt="Start WebSite" width="602" height="401" style="vertical-align:baseline"></p>
+<img title="Start WebSite" src="https://github.com/ilmatte/IISExpressGUI/blob/gh-pages/docs/Documentation_StartSite.png" alt="Start WebSite" width="602" height="401" style="vertical-align:baseline"></p>
 <h2>Create new WebSite</h2>
 <p>If you open the <strong>File</strong> Menu Item in the top left of the window and select:
 <strong>New WebSite</strong> a new WebSite will be added to the list on the left and it will be selected so that you can configure it on the right panel.<br>
 The new WebSite cannot be run until you Save it:<br>
 <br>
-<img title="New WebSite" src="http://download-codeplex.sec.s-msft.com/Download?ProjectName=iisexpressgui&DownloadId=695302" alt="New WebSite" width="602" height="401" style="vertical-align:baseline"></p>
+<img title="New WebSite" src="https://github.com/ilmatte/IISExpressGUI/blob/gh-pages/docs/Documentation_NewSite.png" alt="New WebSite" width="602" height="401" style="vertical-align:baseline"></p>
 </div><div class="ClearBoth"></div>
 © 2017 GitHub, Inc.
 Terms
